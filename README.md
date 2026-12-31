@@ -45,7 +45,7 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 - [Medplum](https://github.com/medplum/medplum) — FHIR CDR mit React SDK, Auth und gehosteter Option
 - [LinuxForHealth FHIR Server](https://github.com/LinuxForHealth/FHIR) — Cloud-native FHIR Server mit Bulk-Data-Support (IBM-originiert)
 - [Aidbox](https://github.com/Aidbox) — FHIR Server + CDR von Health Samurai (PostgreSQL, Subscriptions)
-- [b.well FHIR Server](https://github.com/b-well-io/fhir-server) — MongoDB-basierter FHIR Server
+- [b.well FHIR Server (icanbwell)](https://github.com/icanbwell/fhir-server) — MongoDB-basierter FHIR Server (MIT, aktiv)
 - [FHIR .NET API](https://github.com/FirelyTeam/firely-net-sdk) — .NET SDK (Firely)
 - [SUSHI](https://github.com/FHIR/sushi) — FHIR Shorthand → StructureDefinition Compiler
 - [fhirpath.js](https://github.com/HL7/fhirpath.js) — FHIRPath für JavaScript
@@ -53,9 +53,9 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 
 ### FHIR Client SDKs
 
-- [FHIR.js](https://github.com/FHIR/fhir.js) — JavaScript/TypeScript Client
+- [FHIR.js](https://github.com/FHIR/fhir.js) — JavaScript/TypeScript Client (archiviert, historisch)
 - [fhirclient (Python)](https://github.com/smart-on-fhir/client-py) — SMART on FHIR Python Client
-- [Android FHIR SDK](https://github.com/google/android-fhir) — Google FHIR SDK für Android (Structured Data Capture)
+- [Android FHIR SDK](https://github.com/ohs-foundation/android-fhir) — FHIR SDK für Android / Structured Data Capture (Open Health Stack)
 - [FHIR Swift](https://github.com/smart-on-fhir/Swift-FHIR) — iOS / macOS Client
 
 ### Interoperabilitäts-Engines
@@ -77,19 +77,19 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 - [Imaging Data Commons (IDC)](https://imaging.datacommons.cancer.gov/) — 50M+ anonymisierte DICOM-Studien (NCI)
 - [MIMIC-CXR](https://physionet.org/content/mimic-cxr/2.0.0/) — 377k Röntgenbilder (MIT)
 - [Synthea](https://github.com/synthetichealth/synthea) — Synthetische FHIR-Patientendaten
-- [FHIR Sample Data (Microsoft)](https://github.com/microsoft/fhir-server-samples) — Beispiel-Ressourcen für Dev/Test
+- [FHIR Sample Data (Microsoft)](https://github.com/microsoft/fhir-server-samples) — Beispiel-Ressourcen für Dev/Test (archiviert, historisch)
 - [RSNA DICOM Sample Images](https://www.rsna.org/education/ai-resources-and-training/ai-image-challenge) — Radiologische Beispieldatensätze
 
 ## Conformance Testing & Compliance
 
-- [Inferno](https://github.com/inferno-community/inferno) — ONC-zertifiziertes FHIR-Konformitätstest-Toolkit
-- [Crucible](https://github.com/fhir-crucible/crucible) — FHIR Server Test-Harness
+- [Inferno Framework](https://github.com/inferno-framework/inferno-core) — Open-Source-Framework für FHIR-/ONC-Konformitätstests (Apache-2.0)
+- [Crucible](https://github.com/fhir-crucible/crucible) — FHIR Server Test-Harness (archiviert, historisch)
 - [Touchstone](https://touchstone.aegis.net) — Kommerzielles Konformitätstesting (Referenz)
 
 ## Clinical Decision Support & Analytics
 
 - [CQL Engine](https://github.com/cqframework/clinical_quality_language) — Clinical Quality Language Ausführungs-Engine
-- [SQL on FHIR v2](https://github.com/FHIR/sql-on-fhir) — Analytische SQL-Queries auf FHIR-Daten
+- [SQL on FHIR v2 (IG)](https://github.com/HL7/sql-on-fhir) — Analytische SQL-Views/Queries auf FHIR-Daten (HL7 IG, Draft/aktiv)
 - [cds-hooks](https://github.com/cds-hooks) — Clinical Decision Support Hooks (Spezifikation + Referenz)
 
 ## Cloud Health Data Services
@@ -97,12 +97,12 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 - [AWS HealthLake](https://aws.amazon.com/healthlake) — Verwalteter FHIR-Datenspeicher
 - [Azure Health Data Services](https://azure.microsoft.com/en-us/products/health-data-services) — Verwalteter FHIR + DICOM + MedTech Service
 - [Google Healthcare API](https://cloud.google.com/healthcare-api) — Verwalteter FHIR-, DICOM- und HL7v2-Service
-- [fhir-works-on-aws](https://github.com/awslabs/fhir-works-on-aws) — Framework zur Bereitstellung eines FHIR-Servers auf AWS
+- [fhir-works-on-aws](https://github.com/awslabs/fhir-works-on-aws-deployment) — Historische AWS-FHIR-Server-Referenz (archiviert; für neue Projekte AWS HealthLake prüfen)
 
 ## Security & Identity
 
 - [Keycloak](https://github.com/keycloak/keycloak) — Identity & Access Management (SMART on FHIR via Health Samurai Plugin)
-- [SMART on FHIR IG](https://github.com/HL7/smart-on-fhir-ig) — Implementation Guide mit Auth-Flows
+- [SMART App Launch (HL7 IG)](https://github.com/HL7/smart-app-launch) — SMART-on-FHIR-Implementation-Guide / App-Launch-Framework
 
 ## Resilience & System-Architektur
 
@@ -134,7 +134,7 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 - [FHIR Foundations (HL7)](https://hl7.org/fhir/R4/foundation.html) — Offizielles FHIR-Tutorial
 - [DICOM PS3.5 Data Structures](https://dicom.nema.org/medical/dicom/current/output/chtml/part05/PS3.5.html) — DICOM-Datenmodell
 - [Coursera: HI-FIVE (Health Informatics)](https://www.coursera.org/specializations/health-informatics) — Einführung in die Medizininformatik (Columbia University)
-- [MIT Critical Data Book](https://criticaldata.mit.edu/book/) — Open-Access-Buch zu Data Science im Gesundheitswesen
+- [MIT Critical Data](https://criticaldata.mit.edu/) — MIT-Labor für Data Science im Gesundheitswesen (Open-Access-Ressourcen)
 - [OHDSI Tutorials](https://www.ohdsi.org/) — Observational Health Data Sciences and Informatics
 
 ## Lizenz
