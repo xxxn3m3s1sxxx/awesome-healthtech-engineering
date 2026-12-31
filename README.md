@@ -2,9 +2,12 @@
 
 Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur und Software-Engineering im Gesundheitswesen.
 
+_Letzte inhaltliche Kuratierung: Dezember 2026_
+
 ## Inhaltsverzeichnis
 
 - [Standards & Spezifikationen](#standards--spezifikationen)
+  - [Deutschland & Europa](#deutschland--europa-mii-kbv-gematik)
 - [Open Source Tooling](#open-source-tooling)
 - [Conformance Testing & Compliance](#conformance-testing--compliance)
 - [Clinical Decision Support & Analytics](#clinical-decision-support--analytics)
@@ -17,14 +20,22 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 
 ## Standards & Spezifikationen
 
-- [FHIR R4 (HL7)](https://hl7.org/fhir/R4/) — Aktueller REST-Standard für klinische Daten
-- [DICOM PS3.x (NEMA)](https://www.dicomstandard.org/) — Bildgebungs-Standard (17 Teile)
+- [FHIR (HL7)](https://hl7.org/fhir/) — Standard für klinischen Datenaustausch (R4 weit verbreitet; R5 aktuelle veröffentlichte Version laut HL7-Versionshistorie; R4B vorhanden)
+- [DICOM PS3.x (NEMA)](https://www.dicomstandard.org/) — Mehrteiliger Bildgebungs-Standard (aktuelle PS3.x-Fassung)
 - [HL7 v2](https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185) — Legacy-Nachrichtenformat, weiterhin dominant im Klinik-Alltag
 - [IHE Integration Profiles](https://www.ihe.net/resources/technical_frameworks/) — Profile für geräteübergreifende Workflows
 - [SNOMED CT](https://www.snomed.org/) — Klinische Terminologie
 - [LOINC](https://loinc.org/) — Labordaten-Codierung
 - [ICD-11 (WHO)](https://icd.who.int/) — Diagnoseklassifikation
 - [GS1 Healthcare GTIN](https://www.gs1.org/healthcare) — Medizinprodukte-Identifikation
+
+### Deutschland & Europa (MII, KBV, gematik)
+
+- [HL7 Deutschland (FHIR DE)](https://hl7.de/) — Deutsche HL7/FHIR-Community und Basisprofile
+- [Medizininformatik-Initiative (MII)](https://www.medizininformatik-initiative.de/de) — Nationale Initiative für klinische Forschungsdaten/Interoperabilität
+- [MII Kerndatensatz / FHIR-Module (GitHub)](https://github.com/medizininformatik-initiative) — Offizielle MII-FHIR-Profile und Implementierungsartefakte
+- [gematik (GitHub)](https://github.com/gematik) — Offizielle Spezifikationen/Referenzartefakte (u. a. ePA, TI, E-Rezept-Umfeld)
+- [International Patient Summary (HL7 IPS)](https://hl7.org/fhir/uv/ips/) — FHIR-Implementation-Guide für internationale Patientensummaries
 
 ## Open Source Tooling
 
@@ -102,7 +113,7 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 ## Security & Identity
 
 - [Keycloak](https://github.com/keycloak/keycloak) — Identity & Access Management (SMART on FHIR via Health Samurai Plugin)
-- [SMART App Launch (HL7 IG)](https://github.com/HL7/smart-app-launch) — SMART-on-FHIR-Implementation-Guide / App-Launch-Framework
+- [SMART App Launch (HL7 IG)](https://github.com/HL7/smart-app-launch) — SMART-on-FHIR-Implementation-Guide / App-Launch-Framework (siehe auch hl7.org/fhir/smart-app-launch/)
 
 ## Resilience & System-Architektur
 
@@ -136,6 +147,8 @@ Kuratierte Ressourcenliste für klinische Interoperabilität, Systemarchitektur 
 - [Coursera: HI-FIVE (Health Informatics)](https://www.coursera.org/specializations/health-informatics) — Einführung in die Medizininformatik (Columbia University)
 - [MIT Critical Data](https://criticaldata.mit.edu/) — MIT-Labor für Data Science im Gesundheitswesen (Open-Access-Ressourcen)
 - [OHDSI Tutorials](https://www.ohdsi.org/) — Observational Health Data Sciences and Informatics
+- [OMOP Common Data Model (OHDSI)](https://github.com/OHDSI/CommonDataModel) — Offizielles OMOP-CDM-Repository (Schema/Versionen)
+- [openEHR](https://openehr.org/) — Offene Spezifikationen für klinische Informationsmodelle/Archetypen
 
 ## Lizenz
 
