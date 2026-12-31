@@ -149,6 +149,7 @@ _Letzte inhaltliche Kuratierung: Dezember 2026_
 - [OHDSI Tutorials](https://www.ohdsi.org/) — Observational Health Data Sciences and Informatics
 - [OMOP Common Data Model (OHDSI)](https://github.com/OHDSI/CommonDataModel) — Offizielles OMOP-CDM-Repository (Schema/Versionen)
 - [openEHR](https://openehr.org/) — Offene Spezifikationen für klinische Informationsmodelle/Archetypen
+- [hl7-v2-samples](https://github.com/AckHarbor/hl7-v2-samples) — Fiktive HL7 v2.5 Beispielnachrichten (ADT, ORM, ORU, ACK AA/AE/AR mit ERR) und FHIR R4 Patient zum Testen von Parsern (Code MIT, Samples/Doku CC BY 4.0)
 
 ## Lizenz
 
